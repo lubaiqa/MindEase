@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MindEase">
+
+        <!-- Authentication -->
+        <activity
+            android:name=".ui.auth.SignupActivity"
+            android:exported="false" />
+
+        <!-- User Activities -->
+        <activity
+            android:name=".ui.user.UserDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.user.CounselorListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.user.CounselorDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.user.BookAppointmentActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.user.MyBookingsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.user.BookingDetailsActivity"
+            android:exported="false" />
+
+        <!-- Counselor Activities -->
+        <activity
+            android:name=".ui.counselor.CounselorDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.counselor.CounselorProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.counselor.ManageAvailabilityActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.counselor.BookingRequestsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.counselor.UploadCredentialsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.counselor.ConfirmedAppointmentsActivity"
+            android:exported="false" />
+
+        <!-- Admin Activities -->
+        <activity
+            android:name=".ui.admin.AdminDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.admin.PendingCounselorsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.admin.ApprovedCounselorsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.admin.ManageUsersActivity"
+            android:exported="false" />
+
+        <!-- Main Login Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

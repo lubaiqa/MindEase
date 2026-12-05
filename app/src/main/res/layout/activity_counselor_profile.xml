@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5EE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MindEase"
+            android:textColor="#315B4C"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Professional Profile"
+            android:textColor="#263D34"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Tell students about your professional background."
+            android:textColor="#77736B"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etCounselorSpecialization"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/input_background"
+            android:hint="Specialization (e.g. Clinical Psychology)"
+            android:padding="15dp"
+            android:singleLine="true"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etCounselorQualification"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/input_background"
+            android:hint="Qualification (e.g. MS Psychology)"
+            android:padding="15dp"
+            android:singleLine="true"
+            android:inputType="textCapWords" />
+
+        <EditText
+            android:id="@+id/etCounselorExperience"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/input_background"
+            android:hint="Experience (e.g. 5 years)"
+            android:padding="15dp"
+            android:singleLine="true"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etCounselorFee"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/input_background"
+            android:hint="Session Fee (PKR)"
+            android:padding="15dp"
+            android:singleLine="true"
+            android:inputType="number" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="About You"
+            android:textColor="#263D34"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etCounselorAbout"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/input_background"
+            android:gravity="top"
+            android:hint="Write about your experience and counseling approach..."
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="15dp" />
+
+        <Button
+            android:id="@+id/btnSaveCounselorProfile"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#315B4C"
+            android:text="Save Professional Profile"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</ScrollView>
