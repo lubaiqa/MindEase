@@ -166,9 +166,3 @@ Sensitive configuration files and credentials should never be committed to a pub
 **Development in Progress**
 
 MindEase is currently under development. Features, backend integration, testing, and deployment are being completed progressively.
-
----
-
-\<p align="center">
-&#x20; \<strong>🌿 MindEase — Take a Step Towards a Healthier Mind.\</strong>
-\</p>
