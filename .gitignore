@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+**/build/
+google-services.json
+.idea/
+*.apk
+.kotlin/
