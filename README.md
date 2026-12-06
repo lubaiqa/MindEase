@@ -1,10 +1,10 @@
-# 🌿 MindEase — Mental Wellness & Counselor Appointment App
+#  MindEase — Mental Wellness & Counselor Appointment App
 
 \<p align="center">   \<strong>Your Mental Well-being Matters.\</strong>   \<br/>   A student-focused mental wellness platform designed to make professional counseling more accessible. \</p>
 
 ---
 
-## 📖 About the Project
+##  About the Project
 
 **MindEase** is an Android-based mental wellness and counselor appointment booking application developed using Kotlin and XML in Android Studio.
 
@@ -14,9 +14,9 @@ MindEase also provides dedicated interfaces for counselors and administrators to
 
 The goal of MindEase is to encourage users to prioritize their mental well-being and make accessing counseling services easier and more convenient.
 
-## ✨ Key Features
+##  Key Features
 
-### 👤 User Module
+###  User Module
 
 - User registration and login.
 - Browse available counselors.
@@ -29,7 +29,7 @@ The goal of MindEase is to encourage users to prioritize their mental well-being
 - View booking history and appointment details.
 - Cancel eligible appointments.
 
-### 🧑‍⚕️ Counselor Module
+###  Counselor Module
 
 - Counselor login and dashboard.
 - Create and update professional profiles.
@@ -41,7 +41,7 @@ The goal of MindEase is to encourage users to prioritize their mental well-being
 - Manage confirmed appointments.
 - Add online meeting links for confirmed sessions.
 
-### 🛡️ Admin Module
+###  Admin Module
 
 - Admin dashboard.
 - View pending counselor applications.
@@ -49,7 +49,7 @@ The goal of MindEase is to encourage users to prioritize their mental well-being
 - View approved counselors.
 - Manage user information.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology              | Purpose                             |
 | ----------------------- | ----------------------------------- |
@@ -61,7 +61,7 @@ The goal of MindEase is to encourage users to prioritize their mental well-being
 | Firebase Storage        | Document and credential storage     |
 | Git & GitHub            | Version control and project hosting |
 
-## 🎨 UI Design
+##  UI Design
 
 MindEase follows a calm and minimal visual design to create a comfortable user experience.
 
@@ -71,7 +71,7 @@ MindEase follows a calm and minimal visual design to create a comfortable user e
 - Rounded cards and input fields.
 - Clean typography and simple navigation.
 
-## 📱 Application Modules
+##  Application Modules
 
 | Module               | Description                             |
 | -------------------- | --------------------------------------- |
@@ -83,7 +83,7 @@ MindEase follows a calm and minimal visual design to create a comfortable user e
 | Counselor Dashboard  | Manage counselor activities             |
 | Admin Dashboard      | Manage counselor verification and users |
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 1. Install [Android Studio](https://developer.android.com/studio).
 
@@ -101,7 +101,7 @@ MindEase follows a calm and minimal visual design to create a comfortable user e
 
 6. Run the application using an Android emulator or physical Android device.
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 MindEase/
@@ -133,7 +133,7 @@ MindEase/
 └── README.md
 ```
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Secure real-time Firebase integration.
 - Real-time counselor availability.
@@ -144,7 +144,7 @@ MindEase/
 - Enhanced user experience and accessibility.
 - Production release and Play Store deployment.
 
-## 🔐 Privacy & Security
+##  Privacy & Security
 
 MindEase is designed with user privacy and secure data handling in mind.
 
@@ -152,7 +152,7 @@ Authentication, database access, and credential storage require appropriate Fire
 
 Sensitive configuration files and credentials should never be committed to a public repository.
 
-## 👩‍💻 Developer
+##  Developer
 
 **Project Name:** MindEase
 **Project Type:** Android Application
@@ -160,9 +160,3 @@ Sensitive configuration files and credentials should never be committed to a pub
 **Language:** Kotlin
 **UI:** XML
 **Development Environment:** Android Studio
-
-## 📌 Project Status
-
-**Development in Progress**
-
-MindEase is currently under development. Features, backend integration, testing, and deployment are being completed progressively.
