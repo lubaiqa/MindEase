@@ -1,6 +1,5 @@
 #  MindEase — Mental Wellness & Counselor Appointment App
 
-
 ---
 
 ##  About the Project
