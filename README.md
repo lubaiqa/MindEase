@@ -1,10 +1,10 @@
 #  MindEase — Mental Wellness & Counselor Appointment App
 
-\<p align="center">   \<strong>Your Mental Well-being Matters.\</strong>   \<br/>   A student-focused mental wellness platform designed to make professional counseling more accessible. \</p>
 
 ---
 
 ##  About the Project
+
 
 **MindEase** is an Android-based mental wellness and counselor appointment booking application developed using Kotlin and XML in Android Studio.
 
